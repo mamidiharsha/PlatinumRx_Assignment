@@ -2,9 +2,9 @@ use data_analyst_assessment;
 
 CREATE SCHEMA clinic;
 
--- ===============================
+
 -- CREATE TABLES
--- ===============================
+
 
 CREATE TABLE clinic.clinics (
     cid VARCHAR(50) PRIMARY KEY,
@@ -41,9 +41,8 @@ CREATE TABLE clinic.expenses (
 );
 
 
--- ===============================
 -- INSERT INTO clinics
--- ===============================
+
 
 INSERT INTO clinic.clinics VALUES
 ('c1', 'XYZ Clinic', 'Hyderabad', 'Telangana', 'India'),
@@ -52,9 +51,9 @@ INSERT INTO clinic.clinics VALUES
 ('c4', 'LMN Clinic', 'Bangalore', 'Karnataka', 'India'),
 ('c5', 'DEF Clinic', 'Chennai', 'Tamil Nadu', 'India');
 
--- ===============================
+
 -- INSERT INTO customer
--- ===============================
+
 
 INSERT INTO clinic.customer VALUES
 ('u1', 'Ravi', '9000000001'),
@@ -68,9 +67,9 @@ INSERT INTO clinic.customer VALUES
 ('u9', 'Meena', '9000000009'),
 ('u10', 'Suresh', '9000000010');
 
--- ===============================
+
 -- INSERT INTO clinic_sales
--- ===============================
+
 
 INSERT INTO clinic.clinic_sales VALUES
 ('o1','u1','c1',5000,'2021-10-05','online'),
@@ -94,9 +93,9 @@ INSERT INTO clinic.clinic_sales VALUES
 ('o14','u5','c4',8200,'2021-12-18','online'),
 ('o15','u10','c5',8800,'2021-12-22','walk-in');
 
--- ===============================
+
 -- INSERT INTO expenses
--- ===============================
+
 
 INSERT INTO clinic.expenses VALUES
 ('e1','c1','Rent',2000,'2021-10-01'),

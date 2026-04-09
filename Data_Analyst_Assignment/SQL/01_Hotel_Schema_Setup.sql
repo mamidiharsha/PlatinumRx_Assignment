@@ -3,9 +3,8 @@ create database data_analyst_assessment;
 use data_analyst_assessment;
 CREATE SCHEMA hotel;
 
--- ===============================
+
 -- CREATE TABLES
--- ===============================
 
 CREATE TABLE hotel.users (
     user_id VARCHAR(50) PRIMARY KEY,
@@ -40,9 +39,9 @@ CREATE TABLE hotel.booking_commercials (
     FOREIGN KEY (item_id) REFERENCES hotel.items(item_id)
 );
 
--- ===============================
+
 -- INSERT DATA
--- ===============================
+
 
 -- USERS
 INSERT INTO hotel.users VALUES
